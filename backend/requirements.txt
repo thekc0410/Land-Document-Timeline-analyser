@@ -1,0 +1,13 @@
+pandas
+chromadb
+sentence-transformers
+ollama
+fastapi
+uvicorn
+streamlit
+pdfplumber
+pytesseract
+Pillow
+requests
+pydantic>=2.0
+python-multipart
